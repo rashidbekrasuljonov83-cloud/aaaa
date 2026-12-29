@@ -132,10 +132,10 @@ export default function ProjectsSection() {
       <div className="text-center max-w-2xl mx-auto mb-12">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold text-cyan-400 bg-cyan-500/10 border border-cyan-500/20 mb-3">
           <Layers className="w-3.5 h-3.5" />
-          <span>Selected Work</span>
+          <span>Tanlangan ishlar</span>
         </div>
         <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-white mb-4">
-          Featured Projects
+          Tanlangan loyihalar
         </h2>
         <p className="text-slate-400 text-sm sm:text-base">
           Mening soʻnggi web-ishlanmalarim, startap loyihalarim va texnik
@@ -239,7 +239,7 @@ export default function ProjectsSection() {
                   rel="noreferrer"
                   className="inline-flex items-center gap-1.5 text-xs font-semibold text-white bg-cyan-500/20 hover:bg-cyan-500/30 border border-cyan-500/30 px-3.5 py-2 rounded-lg transition-all duration-200"
                 >
-                  <span>Live Preview</span>
+                  <span>Jonli ko‘rib chiqish</span>
                   <ArrowUpRight className="w-3.5 h-3.5 text-cyan-300" />
                 </a>
 

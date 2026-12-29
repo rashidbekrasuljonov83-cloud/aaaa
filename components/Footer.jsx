@@ -35,13 +35,13 @@ export default function Footer() {
               style={{ color: "var(--text-main)" }}
             >
               Rashidbek
-              <span style={{ color: "var(--accent-color)" }}>.Portfolio</span>
+              <span style={{ color: "var(--accent-color)" }}>.Dev</span>
             </span>
             <span
               className="text-xs ml-2 hidden sm:inline"
               style={{ color: "var(--text-sub)" }}
             >
-              Ultra-modern Glassmorphism Portfolio
+              Ultra zamonaviy Glassmorphism portfeli
             </span>
           </div>
         </div>
@@ -54,7 +54,7 @@ export default function Footer() {
           <div className="flex items-center gap-1">
             <span>Crafted with</span>
             <Heart className="w-3.5 h-3.5 text-rose-500 fill-rose-500 inline mx-0.5" />
-            <span>using Next.js 14, Tailwind CSS & Framer Motion</span>
+            <span>Next.js 14, Tailwind CSS va Framer Motion yordamida</span>
           </div>
           <span className="hidden sm:inline opacity-40">•</span>
           <Link

@@ -5,7 +5,7 @@ import ContactSection from "@/components/ContactSection";
 
 export default function Home() {
   return (
-    <div className="flex flex-col gap-12 sm:gap-20">
+    <div className="flex flex-col items-center justify-center min-h-screen py-2 max-w-full  overflow-x-hidden">
       {/* 1. Hero Section: User status, headline, dynamic CTA buttons, stats */}
       <HeroSection />
 

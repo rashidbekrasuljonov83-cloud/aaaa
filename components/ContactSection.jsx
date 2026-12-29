@@ -12,6 +12,7 @@ import {
   CheckCircle2,
   Sparkles,
   Clock,
+  Instagram,
 } from "lucide-react";
 
 export default function ContactSection() {
@@ -55,6 +56,14 @@ export default function ContactSection() {
       handle: "rashidbekrasuljonov83-cloud",
       url: "https://github.com/rashidbekrasuljonov83-cloud",
       icon: Github,
+      color:
+        "hover:text-purple-400 hover:border-purple-400/40 hover:bg-purple-400/10",
+    },
+    {
+      name: "Instagram",
+      handle: "rashd.uz",
+      url: "https://www.instagram.com/rashd.uz/",
+      icon: Instagram,
       color:
         "hover:text-purple-400 hover:border-purple-400/40 hover:bg-purple-400/10",
     },

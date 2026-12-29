@@ -74,7 +74,7 @@ export default function Navbar() {
             style={{ color: "var(--text-main)" }}
           >
             Rashidbek
-            <span style={{ color: "var(--accent-color)" }}>.Portfolio</span>
+            <span style={{ color: "var(--accent-color)" }}>.Dev</span>
           </span>
         </Link>
 
